@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie App</title>
+    <!-- * favicon Link -->
+    <link rel="shortcut icon" href="Movie App/logo.png" type="image/x-icon">
+    <script src="JS/jquery.js"></script>
+    <!-- Animate.Css Link-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!--! Font awesome FIle -->
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <!--* Bootstrap File -->
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <!--! Main File Css -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="overflow-hidden">
+    <div class="top d-none justify-content-center align-items-center">
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+    <div class="sidebar position-fixed d-flex flex-column justify-content-between py-5 m-0 text-white">
+        <div class="sidebar-control d-flex flex-column justify-content-between position-absolute py-2 text-black">
+            <img src="Movie App/logo.png" alt="logo">
+            <a><i class="fa-solid fa-bars d-flex m-auto fs-4 fw-bold close "></i></a>
+            <div class="outsid-socail d-flex flex-column align-items-center justify-content-center">
+                <i class="fa-solid fa-globe pb-3 "></i>
+                <i class="fa-solid fa-share-nodes"></i>
+            </div>
+        </div>
+        <div class="types">
+            <ul class="ul-types text-center animate__animated">
+                <li class="pt-4"><a you="playing">Now playing</a></li>
+                <li class="pt-4"><a you="Popular">Popular</a></li>
+                <li class="pt-4"><a you="Top">Top Rated</a></li>
+                <li class="pt-4"><a you="Trending">Trending</a></li>
+                <li class="pt-4"><a you="upcoming">upcoming</a></li>
+                <li class="pt-4"><a>Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="social px-1">
+            <ul class="d-flex ">
+                <li><a href=""><i class="px-4 fa-brands fa-facebook-f"></i></a></li>
+                <li><a href=""><i class="px-4 fa-brands fa-twitter"></i></a></li>
+                <li><a href=""><i class="px-4 fa-solid fa-globe"></i></a></li>
+            </ul>
+            <p class="opacity-50 fw-light">Copyright 2022 All Rights Reserved</p>
+            <p class="opacity-50 fw-light">Created by <span>Housam Ramadan</span></p>
+        </div>
+    </div>
+    <div class="loading d-flex justify-content-center align-items-center">
+        <div class="loader"></div>
+    </div>
+
+    <div class="container pt-5 mt-1">
+        <input class="form-control bg-transparent w-50 m-auto rounded-5 text-white" type="search" placeholder="Search"
+            aria-label="readonly input example" id="search">
+        <div class="row">
+
+
+        </div>
+
+        <div class="contact my-5">
+            <h2 class="text-white ">Contact Us</h2>
+            <form action="">
+                <div class="inputs d-flex flex-wrap justify-content-between">
+                    <div class="input">
+                        <input type="text" placeholder="Enter Your Name" required id="name"
+                            oninput="validation(yourName , nameRegex)">
+                        <p class="p-0 m-0 opacity-0 text-danger ">Invalid Name , only Characters allowed</p>
+                    </div>
+                    <div class="input">
+                        <input type="tel" placeholder="Enter Your Phone" required id="phone"
+                            oninput="validation(phone , phoneRegex)">
+                        <p class="p-0 m-0 opacity-0 text-danger ">Invalid Phone Number</p>
+                    </div>
+                    <div class="input">
+                        <input type="email" placeholder="Enter Your Email" required id="email"
+                            oninput="validation(email , emailRegex)">
+                        <p class="p-0 m-0 opacity-0 text-danger ">Invalid Email , Try example@domain.com</p>
+                    </div>
+                    <div class="input">
+                        <input type="number" placeholder="Enter Your Age" required id="age"
+                            oninput="validation(age , ageRegex)">
+                        <p class="p-0 m-0 opacity-0 text-danger ">Your age must be over 16+</p>
+                    </div>
+                    <div class="input">
+                        <input type="password" placeholder="Enter Your Password" required id="password"
+                            oninput="validation(password , passwordRegex)">
+                        <p class="p-0 m-0 opacity-0 text-danger ">Password must contain number & letter at least
+                            8 character</p>
+                    </div>
+                    <div class="input">
+                        <input type="password" placeholder="ReEnter Password" required id="rePassword"
+                            oninput="validation(rePassword , rePasswordRegex)">
+                        <p class="p-0 m-0 opacity-0 text-danger warning">Password not match</p>
+                    </div>
+                </div>
+                <button class="bg-black text-white px-4 py-2 rounded-2 border-0 animate__animated" id="btn" type="submit">
+                    submit
+                </button>
+            </form>
+        </div>
+    </div>
+
+
+
+
+    <!-- ! JS Main File -->
+    <script src="JS/index.js"></script>
+    <!-- Regex JS File -->
+    <script src="JS/regex.js"></script>
+    <!-- * BootStrap JS File -->
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <!-- ! Sidebar JS file -->
+    <script src="JS/sidebar.js"></script>
+    <!-- JQuery CDN -->
+
+
+</body>
+
+</html>
